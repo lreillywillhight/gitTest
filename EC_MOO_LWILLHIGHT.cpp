@@ -21,6 +21,8 @@ int damn; //FUCKCFKOJADCS;OLIKJHSL; KIUSDFVBH IKUHG AB1
 
 //aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 
+//BBBBBBBBBBBBBBBBBBBBBBBBBB
+
 
 const int BOARDSIZE = 4; //size of game space
 const int SCORESIZE = 3; //size of score results, used for sort
