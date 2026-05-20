@@ -17,11 +17,7 @@ game repeats until win
 #include <cstdlib>
 
 using namespace std;
-int damn; //FUCKCFKOJADCS;OLIKJHSL; KIUSDFVBH IKUHG AB1
-
-//aAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
-
-//BBBBBBBBBBBBBBBBBBBBBBBBBB
+int damn; 
 
 
 const int BOARDSIZE = 4; //size of game space
